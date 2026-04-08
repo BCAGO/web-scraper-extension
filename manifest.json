@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "網頁抓取器",
+  "version": "2.0.0",
+  "description": "擷取網頁內容並自動翻譯為繁體中文",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {}
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>網頁抓取器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>網頁抓取器</h1>
+
+    <section class="card options">
+      <label class="toggle-row">
+        <input type="checkbox" id="autoTranslate" checked>
+        <span>自動翻譯為繁體中文</span>
+      </label>
+    </section>
+
+    <section class="card actions">
+      <button id="extractCurrent" class="btn-primary">擷取當前分頁</button>
+      <button id="extractAll" class="btn-primary">批次擷取所有分頁</button>
+    </section>
+
+    <section class="card results-section">
+      <div class="results-header">
+        <h2>擷取結果</h2>
+        <button id="copyResult" class="btn-small" disabled>複製結果</button>
+      </div>
+      <div id="status" class="status"></div>
+      <div id="results" class="results"></div>
+    </section>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
